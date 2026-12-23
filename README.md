@@ -1,5 +1,7 @@
 # AkBag — Editor visual de interfaces web
 
+![AkBag](https://raw.githubusercontent.com/AndreikSarli/AndreikSarli/ed50ec19b29a53960c877c678f9497d5f2cb2d41/assets/akbag.svg)
+
 *Explore, transforme e experimente interfaces diretamente na web.*
 
 Extensão autoral para navegador, voltada à inspeção, experimentação e personalização de interfaces diretamente nas páginas web.
