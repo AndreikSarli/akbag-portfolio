@@ -1,5 +1,7 @@
 # AkBag — Editor visual de interfaces web
 
+*Explore, transforme e experimente interfaces diretamente na web.*
+
 Extensão autoral para navegador, voltada à inspeção, experimentação e personalização de interfaces diretamente nas páginas web.
 
 **Status:** em desenvolvimento experimental. A interface demonstrada identifica-se como v3.0; a estabilidade ainda não foi homologada.
@@ -16,6 +18,10 @@ Extensão autoral para navegador, voltada à inspeção, experimentação e pers
 - Biblioteca de componentes e prévias de aparência.
 - Editor de movimentos e efeitos com linha do tempo.
 - Temas claro e escuro.
+
+## Experiência visual
+
+O projeto explora a edição diretamente sobre a página, aproximando experimentação de design e inspeção técnica sem exigir a troca constante de ferramentas.
 
 ## Galeria
 
